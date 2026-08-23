@@ -23,6 +23,12 @@ public class GerenciadorTarefas {
         }
     }
 
+    public void adicionarTarefa(String tarefa) {
+
+        tarefas.add(tarefa);
+        System.out.println("Tarefa '" + tarefa  + "' adicionada!");
+    }
+
     // =========================================================
     // FEATURE A — ADICIONAR TAREFA
     // Integrante A deverá implementar sua funcionalidade aqui.

@@ -15,6 +15,7 @@ public class Main {
         //
         // =====================================================
 
+        gerenciador.adicionarTarefa("Testando a funcionalidade de adicionar tarefa");
 
         // =====================================================
         // TESTE DA FEATURE B — REMOVER TAREFA
