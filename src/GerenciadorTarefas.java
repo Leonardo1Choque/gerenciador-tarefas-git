@@ -23,22 +23,9 @@ public class GerenciadorTarefas {
         }
     }
 
-    // =========================================================
-    // FEATURE A — ADICIONAR TAREFA
-    // Integrante A deverá implementar sua funcionalidade aqui.
-    // Sugestão de assinatura:
-    //
-    // public void adicionarTarefa(String tarefa)
-    //
-    // =========================================================
 
+    public boolean removerTarefa(String tarefa){
+	return tarefas.remove(tarefa);
+   }
 
-    // =========================================================
-    // FEATURE B — REMOVER TAREFA
-    // Integrante B deverá implementar sua funcionalidade aqui.
-    // Sugestão de assinatura:
-    //
-    // public boolean removerTarefa(String tarefa)
-    //
-    // =========================================================
 }
