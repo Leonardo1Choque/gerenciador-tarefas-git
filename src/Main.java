@@ -7,6 +7,7 @@ public class Main {
         gerenciador.listarTarefas();
 
 
+        gerenciador.adicionarTarefa("Testando a funcionalidade de adicionar tarefa");
 
         gerenciador.removerTarefa("Estudar Git");
         System.out.println("\nEstado final do sistema:");
