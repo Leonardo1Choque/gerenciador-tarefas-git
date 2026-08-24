@@ -23,6 +23,12 @@ public class GerenciadorTarefas {
         }
     }
 
+    public void adicionarTarefa(String tarefa) {
+
+        tarefas.add(tarefa);
+        System.out.println("Tarefa '" + tarefa + "' adicionada!");
+    }
+
 
     public boolean removerTarefa(String tarefa){
 	return tarefas.remove(tarefa);
